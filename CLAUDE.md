@@ -51,3 +51,6 @@ Clarity Theme: Heebo, אקסנט #0891B2, רקע #F9FAFB, אימוגים צפי�
 1. לקרוא את הקובץ `C:\Users\yaaco\Documents\my-workspace\democracy-media\index.html`
 2. לבצע את השינויים המבוקשים ישירות בקובץ
 3. לדחוף לגיטהאב בסיום (`git add index.html && git commit && git push` מתוך תיקיית הפרויקט)
+
+## הנחיות משותפות
+ההנחיות הכלליות לעבודה בכל הפרויקטים נמצאות בקובץ @CLAUDE.shared.md
